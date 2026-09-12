@@ -1,6 +1,6 @@
 
 
-# 👋 Hi, I'm Sridhar — Energy Analyst | Data & AI for Smart Buildings
+# 👋 Hi, I'm Sridhar — Data Analyst | Data & AI for Smart Buildings
 
 - 🇨🇦 Based in Toronto, Canada  
 - ⚡ Focus: Energy analytics, HVAC performance, utility benchmarking, carbon & net-zero, SEM / ISO 50001 mindset  
